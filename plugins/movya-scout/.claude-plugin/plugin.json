@@ -1,0 +1,17 @@
+{
+  "name": "movya-scout",
+  "version": "0.1.0",
+  "description": "Connect to Movya Scout with Google sign-in and verify your delegated agent permissions.",
+  "author": {
+    "name": "Movya",
+    "url": "https://scout.movya.net"
+  },
+  "homepage": "https://scout.movya.net",
+  "repository": "https://github.com/pasaji/movya-scout-plugins",
+  "license": "MIT",
+  "keywords": [
+    "movya",
+    "scout",
+    "prospecting"
+  ]
+}

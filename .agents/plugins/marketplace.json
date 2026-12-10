@@ -1,0 +1,20 @@
+{
+  "name": "movya-scout",
+  "interface": {
+    "displayName": "Movya Scout"
+  },
+  "plugins": [
+    {
+      "name": "movya-scout",
+      "source": {
+        "source": "local",
+        "path": "./codex/movya-scout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

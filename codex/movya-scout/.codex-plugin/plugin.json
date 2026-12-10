@@ -1,0 +1,30 @@
+{
+  "name": "movya-scout",
+  "version": "0.1.0",
+  "description": "Connect to Movya Scout with Google sign-in and verify your delegated agent permissions.",
+  "author": {
+    "name": "Movya",
+    "url": "https://scout.movya.net"
+  },
+  "homepage": "https://scout.movya.net",
+  "repository": "https://github.com/pasaji/movya-scout-plugins",
+  "license": "MIT",
+  "keywords": [
+    "movya",
+    "scout",
+    "prospecting"
+  ],
+  "displayName": "Movya Scout",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Movya Scout",
+    "shortDescription": "Connect to Movya Scout",
+    "longDescription": "Sign in with your named Movya account and verify the current agent's Scout permissions. This first release provides connection verification; company, people, signal and opportunity tools will follow.",
+    "developerName": "Movya",
+    "category": "Productivity",
+    "websiteURL": "https://scout.movya.net",
+    "brandColor": "#205e49",
+    "defaultPrompt": "Check my Movya Scout identity and agent permissions."
+  }
+}

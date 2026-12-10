@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "movya-scout": {
+      "url": "https://scout.movya.net/mcp"
+    }
+  }
+}

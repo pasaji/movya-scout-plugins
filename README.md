@@ -1,0 +1,92 @@
+# Movya Scout plugins
+
+Connect local AI clients to [Movya Scout](https://scout.movya.net) using your
+named Movya Google Workspace account. Installing a plugin grants no data access.
+
+## Available tools
+
+Version 0.1.0 provides **scout_whoami**: the signed-in member and this agent's
+current permissions. Company, people, signal and opportunity tools are not yet
+available. A successful tool call, rather than installation alone, verifies access.
+
+## Codex
+
+In the desktop plugin interface, add a marketplace from repository
+**pasaji/movya-scout-plugins**, then install **Movya Scout** and complete Connect.
+The CLI equivalent is:
+
+```sh
+codex plugin marketplace add pasaji/movya-scout-plugins
+codex plugin add movya-scout@movya-scout
+```
+
+If authentication was not completed during installation, start an interactive
+Codex session and use its MCP controls:
+
+```sh
+/mcp
+/mcp login <server-name-shown-in-the-session>
+```
+
+Start a new chat with the plugin enabled and ask: **Check my Scout identity and
+agent permissions.** Plugin support depends on the client version and workspace
+settings. Ordinary ChatGPT web chat does not install a local CLI plugin.
+For plugin-provided servers, the standalone `codex mcp login` command may report
+that the server is not found; use the active session or desktop Connect instead.
+
+## Claude Code
+
+```sh
+claude plugin marketplace add pasaji/movya-scout-plugins
+claude plugin install movya-scout@movya-scout --scope user
+```
+
+Start Claude Code, use **/mcp**, select the plugin's Scout server and choose
+**Authenticate**. Ask it to call **scout_whoami** after sign-in.
+
+## Claude desktop
+
+Where marketplace plugins are supported, use **Customize → Plugins → Add → Add
+marketplace → Add from a repository**, enter **pasaji/movya-scout-plugins**, then
+add Movya Scout. Connect its MCP server and sign in. Workspace policy and client
+version may affect availability. The Claude Code package is in `plugins/`; the
+Codex package, including its portable manifest, is in `codex/`.
+
+## Google sign-in and permissions
+
+Complete Google sign-in in your browser. The Scout consent page shows the
+requesting client and its callback destination. Client names are supplied by their
+registrants; inspect the destination too. Choose **read** initially, or
+**read/write** when your task requires it and your membership permits it.
+Agent grants never include human approval or member administration, including
+for users with an admin member role. No API key, Google client secret or database
+credential needs to be copied into an AI client.
+
+An administrator must provision your named account first. Being an employee or
+having a `movya.fi` email alone does not grant access. You can revoke a client's
+grant from the Scout web application; the next tool request checks the live grant.
+
+## Other MCP clients
+
+Use **Streamable HTTP** with server name **movya-scout** and URL:
+
+```text
+https://scout.movya.net/mcp
+```
+
+Use the client's OAuth flow with its own registration. Do not reuse the Scout web
+client ID. The server advertises its authorization server automatically.
+Remove an old manual Scout entry before enabling the plugin to avoid duplicate
+connections, while preserving other MCP servers. Removing a local plugin may
+leave an OAuth grant active; revoke it in Scout when ending access.
+
+## What is public
+
+This repository contains connection metadata, installation guidance, one general
+usage skill and the package licence. Private prospect records, membership lists,
+application source, database management tools and credentials are not bundled.
+Private data is retrieved through authenticated application tools when available.
+
+MIT applies to this package only and grants no rights to private Scout data or
+Movya trademarks. Report installation issues through this repository without
+including access tokens, secrets or private business data.

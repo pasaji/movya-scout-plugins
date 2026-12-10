@@ -1,0 +1,14 @@
+{
+  "name": "movya-scout",
+  "description": "Movya Scout connections for local AI clients",
+  "owner": {
+    "name": "Movya"
+  },
+  "plugins": [
+    {
+      "name": "movya-scout",
+      "description": "Connect to Movya Scout with Google sign-in and verify your delegated agent permissions.",
+      "source": "./plugins/movya-scout"
+    }
+  ]
+}
