@@ -1,7 +1,7 @@
 {
   "name": "movya-scout",
-  "version": "0.1.2",
-  "description": "Connect to Movya Scout with Google sign-in and verify your delegated agent permissions.",
+  "version": "0.2.0",
+  "description": "Research companies and record sourced signals in Movya Scout using your delegated permissions.",
   "author": {
     "name": "Movya",
     "url": "https://scout.movya.net"

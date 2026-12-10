@@ -5,9 +5,18 @@ named Movya Google Workspace account. Installing a plugin grants no data access.
 
 ## Available tools
 
-Version 0.1.2 provides **scout_whoami**: the signed-in member and this agent's
-current permissions. Company, people, signal and opportunity tools are not yet
-available. A successful tool call, rather than installation alone, verifies access.
+Version 0.2.0 provides these tools, limited by your current membership and grant:
+
+| Access | Tools |
+|---|---|
+| Read | `scout_whoami`, `scout_list_companies`, `scout_get_company`, `scout_list_signals` |
+| Write | `scout_create_company`, `scout_update_company`, `scout_create_signal`, `scout_update_signal` |
+
+Search companies before creating a record; subsidiaries may share a domain.
+Signals require a source URL and explicit company attribution. Writes use stable
+operation IDs for retries and updates check the current record version. People,
+opportunity and human approval tools are not available in this release.
+A successful tool call, rather than installation alone, verifies access.
 
 ## Codex
 
