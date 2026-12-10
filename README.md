@@ -5,7 +5,7 @@ named Movya Google Workspace account. Installing a plugin grants no data access.
 
 ## Available tools
 
-Version 0.1.0 provides **scout_whoami**: the signed-in member and this agent's
+Version 0.1.1 provides **scout_whoami**: the signed-in member and this agent's
 current permissions. Company, people, signal and opportunity tools are not yet
 available. A successful tool call, rather than installation alone, verifies access.
 
@@ -33,6 +33,9 @@ agent permissions.** Plugin support depends on the client version and workspace
 settings. Ordinary ChatGPT web chat does not install a local CLI plugin.
 For plugin-provided servers, the standalone `codex mcp login` command may report
 that the server is not found; use the active session or desktop Connect instead.
+Enter `/mcp` in Codex's own composer, not PowerShell and not a request for the
+agent to run a terminal command. `movya-scout@movya-scout` is the plugin's install
+identifier; use the MCP server name displayed by the active session for sign-in.
 
 ## Claude Code
 

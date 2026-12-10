@@ -14,6 +14,12 @@ opportunity tools will be added later; describe them as unavailable until the
 server actually exposes them. A plugin installation alone does not verify access.
 
 If authentication is required, use the host client's Connect/Authenticate flow.
+In Codex, ask the user to open `/mcp` in the active session and select Scout's
+sign-in action, or use `/mcp login` with the exact server name shown there.
+These are interactive client commands, not shell commands for the agent to run.
+`movya-scout@movya-scout` identifies the installed plugin, not an MCP server.
+The standalone `codex mcp login` command may not resolve plugin-provided servers;
+when it reports server not found, return to the active session's MCP controls.
 The user signs in with their named Movya Google Workspace account and reviews the
 client name, callback destination and requested read or read/write access. Tokens
 stay in the host client's credential storage. Request access through the Scout
