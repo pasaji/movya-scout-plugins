@@ -5,7 +5,7 @@ named Movya Google Workspace account. Installing a plugin grants no data access.
 
 ## Available tools
 
-Version 0.1.1 provides **scout_whoami**: the signed-in member and this agent's
+Version 0.1.2 provides **scout_whoami**: the signed-in member and this agent's
 current permissions. Company, people, signal and opportunity tools are not yet
 available. A successful tool call, rather than installation alone, verifies access.
 
@@ -36,6 +36,17 @@ that the server is not found; use the active session or desktop Connect instead.
 Enter `/mcp` in Codex's own composer, not PowerShell and not a request for the
 agent to run a terminal command. `movya-scout@movya-scout` is the plugin's install
 identifier; use the MCP server name displayed by the active session for sign-in.
+
+If an older install does not show Scout under `/mcp`, update the marketplace and
+plugin, then start a new session:
+
+```sh
+codex plugin marketplace upgrade movya-scout
+codex plugin add movya-scout@movya-scout
+```
+
+Version 0.1.2 fixes a portable MCP field that Codex 0.175 rejected. OAuth settings
+are discovered from the authenticated server; no credentials belong in the package.
 
 ## Claude Code
 

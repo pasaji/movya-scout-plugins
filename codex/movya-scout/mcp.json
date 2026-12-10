@@ -3,17 +3,7 @@
   "mcpServers": {
     "movya-scout": {
       "type": "streamable-http",
-      "url": "https://scout.movya.net/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://scout.movya.net/mcp"
     }
   }
 }

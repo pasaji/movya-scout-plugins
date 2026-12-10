@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "movya-scout",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect to Movya Scout with Google sign-in and verify your delegated agent permissions.",
   "author": {
     "name": "Movya",
